@@ -1,0 +1,70 @@
+(footprint "LCD1602_Module"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "LCD1602 16x2 Character Display Module 80x36mm Blue NM03076 (16-pin HD44780)")
+  (attr through_hole)
+  (pad "1" thru_hole rect (at 0 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "2" thru_hole oval (at 2.54 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "3" thru_hole oval (at 5.08 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "4" thru_hole oval (at 7.62 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "5" thru_hole oval (at 10.16 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "6" thru_hole oval (at 12.7 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "7" thru_hole oval (at 15.24 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "8" thru_hole oval (at 17.78 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "9" thru_hole oval (at 20.32 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "10" thru_hole oval (at 22.86 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "11" thru_hole oval (at 25.4 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "12" thru_hole oval (at 27.94 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "13" thru_hole oval (at 30.48 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "14" thru_hole oval (at 33.02 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "15" thru_hole oval (at 35.56 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "16" thru_hole oval (at 38.1 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (fp_rect (start -8.5 -3) (end 72.5 34) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
+  (fp_rect (start -8 -2.5) (end 72 33.5) (stroke (width 0.15) (type solid)) (fill none) (layer "F.SilkS"))
+  (fp_rect (start -3.5 4.2) (end 67.5 29.4) (stroke (width 0.2) (type solid)) (fill none) (layer "F.SilkS"))
+  (fp_rect (start 0.5 8.3) (end 63.5 24.7) (stroke (width 0.18) (type solid)) (fill none) (layer "F.SilkS"))
+  (fp_circle (center -5.5 0) (end -4 0) (stroke (width 0.15) (type solid)) (fill none) (layer "F.SilkS"))
+  (fp_circle (center -5.5 31) (end -4 31) (stroke (width 0.15) (type solid)) (fill none) (layer "F.SilkS"))
+  (fp_circle (center 69.5 31) (end 71 31) (stroke (width 0.15) (type solid)) (fill none) (layer "F.SilkS"))
+  (fp_circle (center 69.5 0) (end 71 0) (stroke (width 0.15) (type solid)) (fill none) (layer "F.SilkS"))
+  (fp_poly (pts (xy -20.9500 -17.0000) (xy -19.9500 -18.0000) (xy 59.0500 -18.0000) (xy 59.0500 18.0000) (xy -20.9500 18.0000)) (stroke (width 0.1) (type solid)) (fill none) (layer "F.Fab"))
+  (fp_text reference "REF**" (at 19.0500 -2.6000 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "LCD1602_Module" (at 19.0500 2.6000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+	(embedded_files
+		(file
+			(name "LCD1602_Module.wrl")
+			(type model)
+			(data |KLUv/WClUm0pAAZ/liJAb9IGDEH8kX4TWgObVYnj1RQREFhEIrs3JZBzzc0ATta8rACQAHcAudDz
+			KGXaVKrqUC1Tu9kXpoTS4pRSos1wWOuKkn9rCM2mC5Gdm4sIxRiumAzY4qk0EpMGIoNCaZyIE4lI
+			9zASikczQUk/Sk4KUXLShJKfiWRC0FAoHh4iEBvBEibyNBVGwhZw83CYh2kmJphmgolQsP21jsz4
+			ZEgXo1qJbnYmkQojoTjMU7HthqPhaLDTPBBJJOJhNxwYlngmDxSHeRYaDvVQoXBCZ/ABQgIDQOnO
+			tyWbNdW9qe51JwfY4nWbkxvs4GVZlmVZMFHyd1XlXlK7X4aSEVGh5ADFO1NVKLnBFScymTCGmwrj
+			RCDPZEJgyDOZPOxKo9A8mAJIU9FAHINU1XRMNfTFyixR2kwZsru7XOvr10NXVQntc1cTkXpvHcpd
+			ikr9MuFKiDBz0X32hdY+b6H7aGpmZkutJt5NPWbFTUQnotWchuY0620eGg+dZrQzo1m/eUSj+ezm
+			M9w0RJ/5Zr7hZkKbJfTNZma7dWczJ3Myq9pUd07m5WXN3Dsvq7Wypp5Xz8qrXmtunjXPa02rFRfP
+			iWd1otN6e2e8cxrPaP3+fD+j7z5rpvPa+XY+33xrrnsDDUdGw+Fg7xfT0U2h5EYC4Qg0FKZ5HrZ4
+			72R98upzM63P9N6a11xM5zGtd+I199L4dN74G7/59D2N9/2+56al//Td//3nZkpbSv+2p9tuXZsL
+			nb7Qdqcvc7pVbSr0Uuh0L1PmZdbNRStb9DIrMytDRa8pWplXLTcTrYles1qBbKhRNSRFQ6MkSUFK
+			HYEFxCjJGFLbEsCggQrKMeYMIYZEIgFJnEQSSiQiE0TXiIQxW3L5Gr1+shrsZdpIgdQqykuKEdxV
+			h5GocfYA3LTOmt6qpFeuRjqVATiiVAG4KPGxyIXOmYBIuv+GLW5OLKgSySgTGyYe2bhtQf9mJobs
+			GG4B+M3i8kQjtUnOayXd7OJ8UVUSR3LmjUyAjmNe/BipNEBY17WzQqP6EI7Luy6/5ep8keAIC0QB
+			idBhuUF4LGQRLG1ceJGJJyGvGZy3eUaWogyXuT0rBzb9oP2wTELMXikQX8D5jBEOEHjLGL5InfpD
+			VTqnRcrsD6tSORWpM3+sSsq5SJr/cVUi5yJ1xTmWz7xIaPGBBWA9kSUXpj8/E9D878urGSIRVlOO
+			01WeVPUG4Tk07O4TP42DFKOascPGlpu5mGVPOMijDt/uzVEduR34l9ctVMRmNpfcO8GS3lnSQ/nE
+			Nlxp58gIlpD9jRADdGjV3AQ7Y0YBKbrXUeNtGrqxzdgNP8ZuiDDycJzoca1BxqHQyWNZvzM6IDOJ
+			eHjyJXIW5gafJn201PXSV3T3icmVRXVAsSzj1slCVvWkaBzfxgSsbE15pTmo9QNwEY9mynlmTCB0
+			WKybvH5ECCE5iCChY+V6TXGlkQfp66P74kW/EvIIBfbGoWF52pbVFRxZj8SamiIdt6vb/zHMjO1i
+			a5Eq/Vyr4IQjqGgAL2aA5Dxz+CFPUtg6UvXvuRjUUjkRGYQvQoKSoNuR1JFZswaBEgl/QMhXsXtx
+			NgKEuDau9G/K96OJgU+aiYBPXuLfkzbR78lL7HvSKPI9J2IdIhcxXcQeYi1iXsQ6xC5iaDUe4RNS
+			LChE7IIyNiEaDuKvC8jlbqDD2BzECPgx25Eneowj1W5JAjwPGjxo7ymkURJILANlzWswtyth84iR
+			TAI17sjYqXlmdXT891xyWPlsAjQhbLAK|
+			)
+			(checksum "82F01D8AC3457C4D0D68CF8E7EAC51A5")
+		)
+	)
+	(model "kicad-embed://LCD1602_Module.wrl"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0)))
+)
