@@ -1,0 +1,77 @@
+(footprint "Module_I2C_LCD1602"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "I2C LCD1602 Converter Module PCF8574T Backpack NM03021 (4-pin I2C + 16-pin LCD)")
+  (attr through_hole)
+  (pad "1" thru_hole rect (at 0 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "2" thru_hole oval (at 2.54 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "3" thru_hole oval (at 5.08 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "4" thru_hole oval (at 7.62 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "5" thru_hole oval (at 10.16 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "6" thru_hole oval (at 12.7 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "7" thru_hole oval (at 15.24 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "8" thru_hole oval (at 17.78 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "9" thru_hole oval (at 20.32 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "10" thru_hole oval (at 22.86 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "11" thru_hole oval (at 25.4 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "12" thru_hole oval (at 27.94 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "13" thru_hole oval (at 30.48 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "14" thru_hole oval (at 33.02 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "15" thru_hole oval (at 35.56 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "16" thru_hole oval (at 38.1 0) (size 1.7 2.2) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "17" thru_hole rect (at 40.64 -13.97) (size 1.7 1.7) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "18" thru_hole oval (at 40.64 -11.43) (size 1.7 1.7) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "19" thru_hole oval (at 40.64 -8.89) (size 1.7 1.7) (layers "*.Cu" "*.Mask") (drill 1) )
+  (pad "20" thru_hole oval (at 40.64 -6.35) (size 1.7 1.7) (layers "*.Cu" "*.Mask") (drill 1) )
+  (fp_rect (start -2.3 -17.5) (end 43 2.5) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
+  (fp_rect (start -1.8 -17) (end 42.5 2) (stroke (width 0.15) (type solid)) (fill none) (layer "F.SilkS"))
+  (fp_rect (start 14 -14.5) (end 25 -4.5) (stroke (width 0.18) (type solid)) (fill none) (layer "F.SilkS"))
+  (fp_rect (start 28.5 -14.5) (end 35.5 -7.5) (stroke (width 0.18) (type solid)) (fill none) (layer "F.SilkS"))
+  (fp_circle (center 32 -11) (end 34.2 -11) (stroke (width 0.15) (type solid)) (fill none) (layer "F.SilkS"))
+  (fp_line (start 30.5 -11) (end 33.5 -11) (stroke (width 0.15) (type solid)) (layer "F.SilkS"))
+  (fp_line (start 32 -12.5) (end 32 -9.5) (stroke (width 0.15) (type solid)) (layer "F.SilkS"))
+  (fp_rect (start -1 -12.5) (end 3.5 -6.5) (stroke (width 0.18) (type solid)) (fill none) (layer "F.SilkS"))
+  (fp_rect (start 28.5 -6) (end 35.5 -3) (stroke (width 0.12) (type solid)) (fill none) (layer "F.SilkS"))
+  (fp_poly (pts (xy -1.6800 -16.3600) (xy 42.3200 -16.3600) (xy 42.3200 2.6400) (xy -0.6800 2.6400) (xy -1.6800 1.6400)) (stroke (width 0.1) (type solid)) (fill none) (layer "F.Fab"))
+  (fp_text reference "REF**" (at 20.3200 -16.3200 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "Module_I2C_LCD1602" (at 20.3200 2.6000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+	(embedded_files
+		(file
+			(name "Module_I2C_LCD1602.wrl")
+			(type model)
+			(data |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
+			u3hfiAyVyLzwfgq6I0+c80Gq|
+			)
+			(checksum "768E9119398BF57828ECA2E3FB7B902F")
+		)
+	)
+	(model "kicad-embed://Module_I2C_LCD1602.wrl"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0)))
+)
