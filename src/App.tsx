@@ -5,6 +5,7 @@ import { EdgeAiStudio } from './components/EdgeAiStudio';
 import { FirmwareStudio } from './components/FirmwareStudio';
 import { HardwareStudio } from './components/HardwareStudio';
 import { LibraryVault } from './components/LibraryVault';
+import { LegalFooter } from './components/LegalFooter';
 import { MomoModal } from './components/MomoModal';
 import { MonetizationDeployHub } from './components/MonetizationDeployHub';
 import { SuppliersAndPcbGuide } from './components/SuppliersAndPcbGuide';
@@ -167,6 +168,7 @@ export function App() {
       </div>
 
       <MomoModal open={momoOpen} onClose={() => setMomoOpen(false)} />
+      <LegalFooter />
     </div>
   );
 }
